@@ -15,7 +15,7 @@ You will also need a copy of the configuration file :
 
 [LogHawk Config Example](https://github.com/roliveira1986/LogHawk/blob/master/src/main/resources/logHawkConfig.properties)
 
-For more information on how to configure it, follow this link -> 
+For more information on how to configure it, follow this link -> [How To configure LogHawk](https://github.com/roliveira1986/LogHawk/wiki/How-to-Configure-LogHawk)
 
 Now to run it locally you can simply execute the JAR and provide the configuration file localtion as first argument to the app, example:
 
